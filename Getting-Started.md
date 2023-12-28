@@ -6,3 +6,4 @@
 - Confirm that "#OusterViewer"-gameobject, OusterViewer script has FilePath: "Samples/OS1-128_Rev-06_fw23_Urban-Drive_Dual-Returns.pcap"
 - Confirm that "#OusterViewer"-gameobject, OusterViewer script has ConfigFile: "Samples/OS1-128_Rev-06_fw23_Urban-Drive_Dual-Returns.json"
 - Press Play!
+- You should see this: ![image](https://github.com/Kelobyte/UnityOusterLidarViewer/assets/5438317/c2395f5b-59ce-4eee-9f57-24db27c35871)
