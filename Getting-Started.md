@@ -18,7 +18,7 @@
 <hr>
 
 ### Using LiveStreaming from Ouster Device (***EXPERIMENTAL***)
-- Disable "LoadAtStart"
+- From OusterViewer gameobject, Disable "LoadAtStart"
 - Enable "UseLiveStreaming" (at the bottom of OusterViewer inspector)
 - NOTE: Currently you need to manually assign correct Data Profile in the Inspector *for example "RNG15_RFL8_NIR8" for OS-2-32 Low Data Rate.
 - NOTE: Currently you need to manually assign correct JSON profile file *for example "OS1-128_Rev-06_fw23_Urban-Drive_Dual-Returns.json" and that file should be inside "StreamingAssets/"-folder
