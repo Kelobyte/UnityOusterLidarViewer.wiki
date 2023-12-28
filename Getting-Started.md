@@ -9,3 +9,4 @@
 - ![image](https://github.com/Kelobyte/UnityOusterLidarViewer/assets/5438317/2b07f630-1675-4ab8-b032-946b2c49394f)
 - Press Play!
 - You should see this: ![image](https://github.com/Kelobyte/UnityOusterLidarViewer/assets/5438317/c2395f5b-59ce-4eee-9f57-24db27c35871)
+- You can compare data with ouster online sample viewer: https://data.ouster.dev/share/D03HJ28ZX3245FQQ
