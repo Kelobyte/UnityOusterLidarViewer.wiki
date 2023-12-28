@@ -15,6 +15,8 @@
 - You should see this: ![image](https://github.com/Kelobyte/UnityOusterLidarViewer/assets/5438317/c2395f5b-59ce-4eee-9f57-24db27c35871)
 - You can compare data with ouster online sample viewer: https://data.ouster.dev/share/D03HJ28ZX3245FQQ
 
+<hr>
+
 ### Using LiveStreaming from Ouster Device (***EXPERIMENTAL***)
 - Disable "LoadAtStart"
 - Enable "UseLiveStreaming" (at the bottom of OusterViewer inspector)
