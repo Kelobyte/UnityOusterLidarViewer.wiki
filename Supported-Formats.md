@@ -7,4 +7,5 @@
 
 <hr><br>
 
-You can request new formats using Issues: https://github.com/Kelobyte/UnityOusterLidarViewer/issues
+You can request new formats using Issues:<br>
+https://github.com/Kelobyte/UnityOusterLidarViewer/issues
