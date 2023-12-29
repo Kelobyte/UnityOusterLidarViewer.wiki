@@ -9,7 +9,7 @@
 |---|:---:|
 |BiRP|✅|
 |BiRP (CommandBuffer rendering)|✅|
-|BiRP (Mesh rendering)|❓|
+|BiRP (Mesh rendering)|❌|
 |BiRP+VR (oculus, multipass)|✅|
 |BiRP+VR (oculus, singlepass)|❌|
 
