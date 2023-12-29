@@ -3,7 +3,7 @@
 **! To be updated !**<br><br>
 ✅ = Supported<br>
 ❓ = Unknown / not tested<br>
-❌ = Not supported<br>
+❌ = Not supported in current version<br>
 <br>
 |Feature|Status|
 |---|:---:|
@@ -11,7 +11,7 @@
 |BiRP (CommandBuffer rendering)|✅|
 |BiRP (Mesh rendering)|❓|
 |BiRP+VR (oculus, multipass)|✅|
-|BiRP+VR (oculus, singlepass)|❓|
+|BiRP+VR (oculus, singlepass)|❌|
 
 |Feature|Status|
 |---|:---:|
