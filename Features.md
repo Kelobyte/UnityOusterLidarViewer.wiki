@@ -1,10 +1,15 @@
 ### FEATURES
 
-**! To be updated !**
-
+**! To be updated !**<br><br>
+✅ = Supported<br>
+❓ = Unknown / not tested<br>
+❌ = Not supported<br>
+<br>
 |Feature|Status|
 |---|:---:|
 |BiRP|✅|
+|BiRP (CommandBuffer rendering)|✅|
+|BiRP (Mesh rendering)|❓|
 |BiRP+VR (multipass)|❓|
 |BiRP+VR (singlepass)|❓|
 
@@ -23,7 +28,7 @@
 |Feature|Status|
 |---|:---:|
 |Android (pcap)|❓|
-|Android (pcap streaming)|❓|
-|Android (live stream from device)|❓|
+|Android (pcap streaming)|❌|
+|Android (live stream from device)|❌|
 |Android (OpenGLES)|❓|
 |Android (Vulcan)|❓|
