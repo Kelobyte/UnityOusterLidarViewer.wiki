@@ -1,3 +1,4 @@
 Welcome to the UnityOusterLidarViewer wiki!
 
-- See getting started: https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Getting-Started
+- Getting started: https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Getting-Started
+- Features and limitations: https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Features
