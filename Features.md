@@ -11,7 +11,7 @@
 |BiRP (CommandBuffer rendering)|✅|
 |BiRP (Mesh rendering)|❌|
 |BiRP+VR (oculus, multipass)|✅|
-|BiRP+VR (oculus, singlepass)|❌|
+|BiRP+VR (oculus, singlepass)|✅|
 
 |Feature|Status|
 |---|:---:|
@@ -25,13 +25,13 @@
 |HDRP+VR (multipass)|❓|
 |HDRP+VR (singlepass)|❓|
 
-|Feature|Status|
-|---|:---:|
-|Android (pcap)|❓|
-|Android (pcap streaming)|❌|
-|Android (live stream from device)|❌|
-|Android (OpenGLES)|❓|
-|Android (Vulcan)|❓|
+|Feature|Status|Info|
+|---|:---:|---|
+|Android (pcap)|❓||
+|Android (pcap streaming)|❌||
+|Android (live stream from device)|❌|Probably won't be added, too many lost packets|
+|Android (OpenGLES)|❓||
+|Android (Vulcan)|❓||
 
 |Feature|Status|Info|
 |---|:---:|---|
