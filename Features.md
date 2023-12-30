@@ -14,7 +14,7 @@
 
 |Feature|Status|Info|
 |---|:---:|---|
-|BiRP|✅||
+|BiRP|✅|Built-In RenderPipeline|
 |BiRP (CommandBuffer rendering)|✅||
 |BiRP (Mesh rendering)|❌|Will be added later|
 |BiRP+VR (desktop Oculus, multipass)|✅||
