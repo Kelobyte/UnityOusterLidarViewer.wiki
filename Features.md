@@ -1,4 +1,4 @@
-### FEATURES
+### FEATURES Version 0.5
 
 **! To be updated !**<br><br>
 ✅ = Supported<br>
