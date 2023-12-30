@@ -5,13 +5,13 @@
 ❓ = Unknown / not tested<br>
 ❌ = Not supported in current version<br>
 <br>
-|Feature|Status|
-|---|:---:|
-|BiRP|✅|
-|BiRP (CommandBuffer rendering)|✅|
-|BiRP (Mesh rendering)|❌|
-|BiRP+VR (oculus, multipass)|✅|
-|BiRP+VR (oculus, singlepass)|✅|
+|Feature|Status|Info|
+|---|:---:|---
+|BiRP|✅||
+|BiRP (CommandBuffer rendering)|✅||
+|BiRP (Mesh rendering)|❌|Will be added later|
+|BiRP+VR (oculus, multipass)|✅||
+|BiRP+VR (oculus, singlepass)|✅||
 
 |Feature|Status|
 |---|:---:|
