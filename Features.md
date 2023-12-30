@@ -32,3 +32,8 @@
 |Android (live stream from device)|❌|
 |Android (OpenGLES)|❓|
 |Android (Vulcan)|❓|
+
+|Feature|Status|Info|
+|---|:---:|---|
+|Old Input System|✅|Example camera controller|
+|New Input System|❌|You need to use other camera controllers or modify example cam controller for new input system|
