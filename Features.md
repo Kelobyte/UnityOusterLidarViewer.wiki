@@ -5,25 +5,32 @@
 ❓ = Unknown / not tested<br>
 ❌ = Not supported in current version<br>
 <br>
+
 |Feature|Status|Info|
-|---|:---:|---
+|---|:---:|---|
+|PCAP Playback|✅||
+|Large PCAP Streaming|✅||
+|Live streaming from Device|❓|Not confirmed yet from live device, but will be fixed if any issues|
+
+|Feature|Status|Info|
+|---|:---:|---|
 |BiRP|✅||
 |BiRP (CommandBuffer rendering)|✅||
 |BiRP (Mesh rendering)|❌|Will be added later|
 |BiRP+VR (desktop Oculus, multipass)|✅||
 |BiRP+VR (desktop Oculus, singlepass)|✅||
 
-|Feature|Status|
-|---|:---:|
-|URP|❓|
-|URP+VR (multipass)|❓|
-|URP+VR (singlepass)|❓|
+|Feature|Status|Info|
+|---|:---:|---|
+|URP|❓||
+|URP+VR (multipass)|❓||
+|URP+VR (singlepass)|❓||
 
-|Feature|Status|
-|---|:---:|
-|HDRP|❓|
-|HDRP+VR (multipass)|❓|
-|HDRP+VR (singlepass)|❓|
+|Feature|Status|Info|
+|---|:---:|---|
+|HDRP|❓||
+|HDRP+VR (multipass)|❓||
+|HDRP+VR (singlepass)|❓||
 
 |Feature|Status|Info|
 |---|:---:|---|
