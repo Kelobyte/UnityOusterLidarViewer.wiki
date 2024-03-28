@@ -1,5 +1,8 @@
 ### FEATURES Version 0.5.2
 
+See also Supported Formats:<br>
+https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Supported-Formats
+
 **! To be updated !**<br><br>
 ✅ = Supported<br>
 ❓ = Unknown / not tested<br>
