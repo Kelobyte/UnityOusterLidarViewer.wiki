@@ -19,12 +19,12 @@ https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Supported-Formats
 |BiRP (Mesh rendering)|❌|Will be added later|
 |BiRP+VR (desktop Oculus, multipass)|✅||
 |BiRP+VR (desktop Oculus, singlepass)|✅||
-|URP|❓||
-|URP+VR (multipass)|❓||
-|URP+VR (singlepass)|❓||
-|HDRP|❓||
-|HDRP+VR (multipass)|❓||
-|HDRP+VR (singlepass)|❓||
+|URP|✅||
+|URP+VR (multipass)|✅||
+|URP+VR (singlepass)|✅||
+|HDRP|✅|| *Requires small code modification https://github.com/Kelobyte/UnityOusterLidarViewer/issues/2
+|HDRP+VR (multipass)|✅|| *Requires small code modification https://github.com/Kelobyte/UnityOusterLidarViewer/issues/2
+|HDRP+VR (singlepass)|❌||
 |Android (pcap)|❓||
 |Android (pcap streaming)|❌||
 |Android (live stream from device)|❌|Probably won't be added, too many lost packets|
