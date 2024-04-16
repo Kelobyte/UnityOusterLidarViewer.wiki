@@ -22,8 +22,8 @@ https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Supported-Formats
 |URP|✅||
 |URP+VR (multipass)|✅||
 |URP+VR (singlepass)|✅||
-|HDRP|✅|| *Requires small code modification https://github.com/Kelobyte/UnityOusterLidarViewer/issues/2
-|HDRP+VR (multipass)|✅|| *Requires small code modification https://github.com/Kelobyte/UnityOusterLidarViewer/issues/2
+|HDRP|✅|*Requires small code modification https://github.com/Kelobyte/UnityOusterLidarViewer/issues/2|
+|HDRP+VR (multipass)|✅|*Requires small code modification https://github.com/Kelobyte/UnityOusterLidarViewer/issues/2|
 |HDRP+VR (singlepass)|❌||
 |Android (pcap)|❓||
 |Android (pcap streaming)|❌||
