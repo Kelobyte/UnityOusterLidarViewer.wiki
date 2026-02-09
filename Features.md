@@ -16,7 +16,7 @@ https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Supported-Formats
 |Live streaming from Device|❓|Not confirmed yet from live device, but will be fixed if any issues|
 |BiRP|✅|Built-In RenderPipeline|
 |BiRP (CommandBuffer rendering)|✅||
-|BiRP (Mesh rendering)|❌|Will be added later|
+|BiRP (Mesh rendering)|✅|Should work in URP also?|
 |BiRP+VR (desktop Oculus, multipass)|✅||
 |BiRP+VR (desktop Oculus, singlepass)|✅||
 |URP|✅||
