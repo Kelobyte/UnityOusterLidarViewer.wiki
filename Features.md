@@ -1,4 +1,4 @@
-### FEATURES Version 0.5.2
+### FEATURES Version 0.6.0
 
 See also Supported Formats:<br>
 https://github.com/Kelobyte/UnityOusterLidarViewer/wiki/Supported-Formats
